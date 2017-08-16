@@ -1,3 +1,4 @@
+# Overview
 | Branch| Description | Remarks |
 | --- | --- | --- |
 | dev-base | Base installer, will install all packages | Should be used on modern OS |
@@ -5,3 +6,12 @@
 | dev-nocmake | Same as dev-base, but no CMake will be built, instead the system wide CMake version will be used | Use if recent (3.6 and above) version of CMake is installed in `/usr/bin` or `/usr/sbin` |
 | dev-nocmakenoroot | Same as dev-nocmakenoroot, but no ROOT will be built, instead the system wide version will be used, `$ROOTSYS` needs to be set| Use if recent (3.6 and above) version of CMake and ROOT (ROOT 6.08 and above) are available |
 | dev-desynaf| Custom installer for installation on the DESY NAF | Only use on DESY NAF as it sets some hard-coded paths specific to DESY NAF |
+
+## Usage in Docker Images
+| Distribution | Used Branch|
+| --- | --- |
+| CernCentOS7 | dev-base |
+| Fedora26 | dev-base |
+| SLC6 | dev-findpython |
+| Ubuntu17 | dev-base |
+| ArchLinux | dev-nocmake |
