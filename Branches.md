@@ -15,3 +15,4 @@
 | SLC6 | dev-findpython | 6.3.1 |
 | Ubuntu17 | dev-base | 6.3.0 |
 | ArchLinux | dev-nocmake | 7.1.1 |
+| SLC6-devtoolset4 | dev-findpython | 5.3.1 |
