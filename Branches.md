@@ -8,10 +8,10 @@
 | dev-desynaf| Custom installer for installation on the DESY NAF | Only use on DESY NAF as it sets some hard-coded paths specific to DESY NAF |
 
 ## Usage in Docker Images
-| Distribution | Used Branch|
-| --- | --- |
-| CernCentOS7 | dev-base |
-| Fedora26 | dev-base |
-| SLC6 | dev-findpython |
-| Ubuntu17 | dev-base |
-| ArchLinux | dev-nocmake |
+| Distribution | Used Branch | gcc |
+| --- | --- | --- |
+| CernCentOS7 | dev-base | ? |
+| Fedora26 | dev-base | 7.1.1 |
+| SLC6 | dev-findpython | ? |
+| Ubuntu17 | dev-base | 6.3.0 |
+| ArchLinux | dev-nocmake | ? |
