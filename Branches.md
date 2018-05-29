@@ -6,7 +6,9 @@
 | dev-nocmake | Same as dev-base, but no CMake will be built, instead the system wide CMake version will be used | Use if recent (3.6 and above) version of CMake is installed in `/usr/bin` or `/usr/sbin` |
 | dev-nocmakenoroot | Same as dev-nocmakenoroot, but no ROOT will be built, instead the system wide version will be used, `$ROOTSYS` needs to be set| Use if recent (3.6 and above) version of CMake and ROOT (ROOT 6.08 and above) are available |
 | dev-desynaf| Custom installer for installation on the DESY NAF | Only use on DESY NAF as it sets some hard-coded paths specific to DESY NAF |
-
+| dev-base-exp| Base installer | Three install files, one for everything, one w/o cmake and one w/o cmake and ROOT |
+| dev-desynaf-exp| Custom installer for installation on the DESY NAF | Only use on DESY NAF as it sets some hard-coded paths specific to DESY NAF |
+| dev-findpython-exp | Same as dev-base-exp, but ROOT will search for Python installation via `which python` | Might be required if Python is obtained in some extra way, e.g. via rh-python27 on SLC 6 |
 ## Usage in Docker Images
 | Distribution | Used Branch | gcc |
 | --- | --- | --- |
